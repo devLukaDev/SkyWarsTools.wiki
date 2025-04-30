@@ -1,7 +1,7 @@
 A snapshot is the capture of a player's stats at a certain moment in time. Currently, this snapshot consists of the following properties:
 
 ```
-	  "queried": 1746006803179,
+      "queried": 1746006803179,
       "uuid": "0068d9ff-46fa-4aae-8bcf-86a215cd4264",
       "player": "LifelessNerd",
       "statsVersion": 3,
