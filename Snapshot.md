@@ -1,4 +1,4 @@
-A snapshot is the capture of a player's stats at a certain moment in time. Currently, this snapshot consists of the following properties:
+A snapshot is the capture of a player's stats at a certain moment in time. If you look up a player, such a snapshot is made. Currently, a snapshot consists of the following properties:
 
 ```
       "queried": 1746006803179,
