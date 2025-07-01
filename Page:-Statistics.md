@@ -5,6 +5,7 @@ The main stats are the stats that are captured in [Snapshots](https://github.com
 Extra stats that are of less importance. Head distribution, Chests opened and such.
 * **Kits**<br>
 Each kit, both in Normal and Insane are tracked. The kills, deaths, wins, losses and playtime. The kit experience is also included, shown as the prestige. These tables can be sorted when clicking on the header.
+* **Kit Prestiges**<br>Your progress towards a kit prestige. Sort by closest to next prestige, or highest.
 * **Descent**<br>
 The player's Angel's Descent progression. This is almost identical to how Hypixel shows in on the server. This means that when hovering (or clicking on mobile) over an upgrade, the upgrade is shown, and not the current value (except when maxed of course).
 * **Ranked**<br>
